@@ -2,7 +2,7 @@
 gamerule send_command_feedback false
 
 #Disable datapack
-datapack disable "file/random-item-giver-1-6-3-mc-26-3.zip"
+datapack disable "file/random-item-giver-1-6-4-mc-26-4.zip"
 
 #Cleanup remaining settings
 scoreboard objectives remove tempConversion
@@ -28,7 +28,7 @@ data remove storage randomitemgiver:settings items
 #Post that datapack was disabled
 tellraw @a {text: ''}
 tellraw @a [{text: 'Random Item Giver was successfully disabled.',color: 'green'}]
-tellraw @a [{text: '[',color: 'gray',click_event:{'action':'run_command', command: '/datapack enable \'file/random-item-giver-1-6-3-mc-26-3.zip\''},hover_event:{action: 'show_text', value: 'Enable the datapack again'}},{text: '➤',color: 'gold',click_event:{'action':'run_command', command: '/datapack enable \'file/random-item-giver-1-6-3-mc-26-3.zip\''},hover_event:{action: 'show_text', value: 'Enable the datapack again'}},{text: ']',color: 'gray',click_event:{'action':'run_command', command: '/datapack enable \'file/random-item-giver-1-6-3-mc-26-3.zip\''},hover_event:{action: 'show_text', value: 'Enable the datapack again'}},{text: ' ',click_event:{'action':'run_command', command: '/datapack enable \'file/random-item-giver-1-6-3-mc-26-3.zip\''},hover_event:{action: 'show_text', value: 'Enable the datapack again'}},{text: 'Click here to enable it again.',color: 'gold',click_event:{'action':'run_command', command: '/datapack enable \'file/random-item-giver-1-6-3-mc-26-3.zip\''},hover_event:{action: 'show_text', value: 'Enable the datapack again'}}]
+tellraw @a [{text: '[',color: 'gray',click_event:{'action':'run_command', command: '/datapack enable \'file/random-item-giver-1-6-4-mc-26-4.zip\''},hover_event:{action: 'show_text', value: 'Enable the datapack again'}},{text: '➤',color: 'gold',click_event:{'action':'run_command', command: '/datapack enable \'file/random-item-giver-1-6-4-mc-26-4.zip\''},hover_event:{action: 'show_text', value: 'Enable the datapack again'}},{text: ']',color: 'gray',click_event:{'action':'run_command', command: '/datapack enable \'file/random-item-giver-1-6-4-mc-26-4.zip\''},hover_event:{action: 'show_text', value: 'Enable the datapack again'}},{text: ' ',click_event:{'action':'run_command', command: '/datapack enable \'file/random-item-giver-1-6-4-mc-26-4.zip\''},hover_event:{action: 'show_text', value: 'Enable the datapack again'}},{text: 'Click here to enable it again.',color: 'gold',click_event:{'action':'run_command', command: '/datapack enable \'file/random-item-giver-1-6-4-mc-26-4.zip\''},hover_event:{action: 'show_text', value: 'Enable the datapack again'}}]
 
 #Re-enable feedback
 gamerule send_command_feedback true

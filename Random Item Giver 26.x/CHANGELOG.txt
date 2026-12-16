@@ -8,6 +8,12 @@
 
 ======= 26.x =========
 
+Version 1.6.4 for Minecraft 26.4 (16.12.2026)
+* Added new items from 26.4
+* Updated to 26.4
+* Fixed settings not being reset correctly on uninstall
+* Fixed "items received" message not respecting item count
+
 Version 1.6.3 for Minecraft 26.3 (28.11.2026)
 * Fixed item modifiers and item count settings not working
 * Reworked internal loot table structure
@@ -15,7 +21,7 @@ Version 1.6.3 for Minecraft 26.3 (28.11.2026)
 Version 1.6.2 for Minecraft 26.3 (01.10.2026)
 + Added new items from 26.3
 * Fixed some items not being affected by amount setting
-* Updated to 26.2
+* Updated to 26.3
 
 Version 1.6.1 for Minecraft 26.2 (18.06.2026)
 + Added new items from 26.2
