@@ -24,3 +24,4 @@ Snapshots of older versions are not listed, but there's generally only one versi
 | 26.1             | 1.6.0              |
 | 26.2             | 1.6.1              |
 | 26.3             | 1.6.3              |
+| 26.4             | 1.6.4              |
