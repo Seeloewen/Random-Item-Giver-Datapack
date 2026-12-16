@@ -20,8 +20,8 @@ execute if data storage randomitemgiver:settings {items:{same_item:0}} run score
 execute if data storage randomitemgiver:settings {items:{same_item:0}} run function randomitemgiver:give_items/roll_table
 
 #Post that you got an item (if enabled)
-execute as @a if data storage randomitemgiver:settings {general:{item_amount:1}} if data storage randomitemgiver:settings {general:{show_message:1}} run execute if score @s canGetItems matches 1 run tellraw @s [{text: '(',color: 'gray'},{text: '✸',color: 'aqua'},{text: ') ',color: 'gray'},{text: 'You received a new item!',color: 'aqua'}]
-execute as @a unless data storage randomitemgiver:settings {general:{item_amount:1}} if data storage randomitemgiver:settings {general:{show_message:1}} run execute if score @s canGetItems matches 1 run tellraw @s [{text: '(',color: 'gray'},{text: '✸',color: 'aqua'},{text: ') ',color: 'gray'},{text: 'You received new items!',color: 'aqua'}]
+execute as @a if data storage randomitemgiver:settings {items:{amount:1}} if data storage randomitemgiver:settings {general:{show_message:1}} run execute if score @s canGetItems matches 1 run tellraw @s [{text: '(',color: 'gray'},{text: '✸',color: 'aqua'},{text: ') ',color: 'gray'},{text: 'You received a new item!',color: 'aqua'}]
+execute as @a unless data storage randomitemgiver:settings {items:{amount:1}} if data storage randomitemgiver:settings {general:{show_message:1}} run execute if score @s canGetItems matches 1 run tellraw @s [{text: '(',color: 'gray'},{text: '✸',color: 'aqua'},{text: ') ',color: 'gray'},{text: 'You received new items!',color: 'aqua'}]
 
 #Play sound that you got an item (if enabled)
 execute as @a at @s if data storage randomitemgiver:settings {general:{sound_type:1}} if data storage randomitemgiver:settings {general:{enable_sound:1}} run execute if score @s canGetItems matches 1 run playsound entity.item.pickup player @p
