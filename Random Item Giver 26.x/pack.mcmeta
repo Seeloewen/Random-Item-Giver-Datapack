@@ -1,8 +1,8 @@
 {
   "pack": {
-    "pack_format": 121,
-    "min_format": [121, 0],
-    "max_format": [121, 0],
-    "description": "§6Random Item Giver 1.6.3 §7by §cLouis9 §8[§b26.3§8]"
+    "pack_format": 129,
+    "min_format": [129, 0],
+    "max_format": [129, 0],
+    "description": "§6Random Item Giver 1.6.4 §7by §cLouis9 §8[§b26.4§8]"
   }
 }
