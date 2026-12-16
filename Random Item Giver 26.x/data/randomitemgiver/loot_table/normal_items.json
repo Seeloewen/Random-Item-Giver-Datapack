@@ -1,16 +1,12 @@
 {
-  "pools": 
-  [
+  "pools": [
     {
       "rolls": 1,
-      "modifier":
-      {
+      "modifier": {
         "type": "set_count",
-        "count": 
-        {
+        "count": {
           "type": "minecraft:score",
-          "target": 
-          {
+          "target": {
             "type": "minecraft:fixed",
             "name": "rig"
           },
@@ -5789,6 +5785,114 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:poplar_chest_boat"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:brittle_ice"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:icicle"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ice_crystal"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ice_ball"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:packed_ice_bricks"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:packed_ice_brick_stairs"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:packed_ice_brick_slab"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:packed_ice_brick_wall"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chiseled_packed_ice"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:snow_bricks"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:snow_brick_slab"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:snow_brick_stairs"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:snow_brick_wall"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:calcite_pillar"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:calcite_slab"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:calcite_stairs"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:calcite_wall"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:polished_calcite"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:polished_calcite_slab"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:polished_calcite_stairs"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:polished_calcite_wall"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:polished_calcite_bricks"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:polished_calcite_brick_slab"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:polished_calcite_brick_stairs"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:polished_calcite_brick_wall"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chiseled_soulshale"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_flurry"
         }
       ]
     }
